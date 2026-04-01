@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>KZ University Consultation</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="stylesheet" href="https://www.w3schools.com/w3css/5/w3.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Raleway">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<script src="script.js" defer></script>
+<style>
+body,h1,h2,h3,h4,h5,h6 {font-family: "Raleway", sans-serif}
+</style>
+</head>
+<body class="w3-light-grey w3-content" style="max-width:1600px">
+
+<!-- Sidebar/menu -->
+<nav class="w3-sidebar w3-collapse w3-white w3-animate-left" style="z-index:3;width:300px;" id="mySidebar"><br>
+  <div class="w3-container">
+    <a href="#" onclick="w3_close()" class="w3-hide-large w3-right w3-jumbo w3-padding w3-hover-grey" title="close menu">
+      <i class="fa fa-remove"></i>
+    </a>
+    <img src="icon.png" style="width:45%;" class="w3-round"><br><br>
+    <h4><b>KZ University Consulting</b></h4>
+    <p class="w3-text-grey">Helping students enter top universities in Kazakhstan</p>
+  </div>
+  <div class="w3-bar-block">
+    <a href="#universities" class="w3-bar-item w3-button w3-padding w3-text-teal" aria-label="Go to Universities section">
+<i class="fa fa-university w3-margin-right"></i>UNIVERSITIES</a>
+
+<a href="#services" class="w3-bar-item w3-button w3-padding" aria-label="Go to Services section">
+<i class="fa fa-briefcase w3-margin-right"></i>SERVICES</a>
+
+<a href="#contact" class="w3-bar-item w3-button w3-padding" aria-label="Go to Contact section">
+<i class="fa fa-envelope w3-margin-right"></i>CONTACT</a>
+
+  </div>
+  <div class="w3-panel w3-large">
+    <i class="fa fa-facebook-official w3-hover-opacity"></i>
+    <i class="fa fa-instagram w3-hover-opacity"></i>
+    <i class="fa fa-snapchat w3-hover-opacity"></i>
+    <i class="fa fa-pinterest-p w3-hover-opacity"></i>
+    <i class="fa fa-twitter w3-hover-opacity"></i>
+    <i class="fa fa-linkedin w3-hover-opacity"></i>
+  </div>
+</nav>
+
+<!-- Overlay effect when opening sidebar on small screens -->
+<div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+<!-- !PAGE CONTENT! -->
+<main class="w3-main" style="margin-left:300px">
+
+
+
+  <!-- Header -->
+  <header id="portfolio">
+    <a href="#"><img src="/w3images/avatar_g2.jpg" style="width:65px;" class="w3-circle w3-right w3-margin w3-hide-large w3-hover-opacity"></a>
+    <span class="w3-button w3-hide-large w3-xxlarge w3-hover-text-grey" onclick="w3_open()"><i class="fa fa-bars"></i></span>
+    <div class="w3-container">
+    <h1><b>Study in Kazakhstan</b></h1>
+
+     <div class="w3-section w3-bottombar w3-padding-16">
+      <button class="w3-button w3-black">ALL</button>
+
+<iframe width="100%" height="315" 
+src="https://www.youtube.com/embed/jeulxfbheGU?si=Fwd7M4nnwwETRdgm" 
+title="University Overview" frameborder="0" allowfullscreen loading="lazy"> </iframe>
+     
+    </div>
+    </div>
+  </header>
+  
+  <!-- First Photo Grid-->
+    <div class="w3-row-padding">
+     <div class="w3-third w3-container w3-margin-bottom"> 
+        <img src="nu.jpg" alt="NU" style="width:100%" class="w3-hover-opacity"> 
+        <div class="w3-container w3-white"> 
+            <p><b>&quot;Nazarbayev University &quot;</b></p> 
+            <p>Leading research university in Astana. English-medium programs, international faculty, strong scholarship opportunities.</p> 
+        </div> 
+    </div> 
+    <div class="w3-third w3-container w3-margin-bottom"> 
+        <img src="enu.jpg" alt="ENU" style="width:100%" class="w3-hover-opacity"> 
+        <div class="w3-container w3-white"> <p><b>&quot;L.N. Gumilyov Eurasian National University &quot;</b></p>
+             <p>One of the top public universities in Kazakhstan offering diverse bachelor and master programs.</p> 
+            </div>
+         </div>
+          <div class="w3-third w3-container"> <img src="al-farabi.jpg" alt="KazNU" style="width:100%" class="w3-hover-opacity"> 
+            <div class="w3-container w3-white"> <p><b> &quot;Al-Farabi Kazakh National University &quot;</b></p> 
+                <p>Top-ranked university in Almaty known for science, engineering, and humanities programs.</p>
+             </div> 
+            </div> 
+        </div>
+
+  
+  <!-- Second Photo Grid-->
+  <div class="w3-row-padding" id="services">
+    <div class="w3-third w3-container w3-margin-bottom">
+      <img src="admission.webp" alt="Admission Consultation" style="width:100%" class="w3-hover-opacity" loading="lazy">
+      <div class="w3-container w3-white">
+        <p><b>Admission Consultation</b></p>
+        <p>We guide students through university selection, document preparation, and application submission.</p>
+      </div>
+    </div>
+    <div class="w3-third w3-container w3-margin-bottom">
+      <img src="scholarship.jpg" alt="Scholarship Assistance" style="width:100%" class="w3-hover-opacity" loading="lazy">
+      <div class="w3-container w3-white">
+        <p><b>Scholarship Assistance</b></p>
+        <p>Full support for applying to government and university-funded scholarships.</p>
+      </div>
+    </div>
+    <div class="w3-third w3-container">
+      <img src="career.jpg" alt="Career Planning" style="width:100%" class="w3-hover-opacity" loading="lazy">
+      <div class="w3-container w3-white">
+        <p><b>Career Planning</b></p>
+        <p>Helping students choose majors based on career goals and market demand.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="w3-center w3-padding-32">
+    <div class="w3-bar">
+      <a href="#" class="w3-bar-item w3-button w3-hover-black">«</a>
+      <a href="#" class="w3-bar-item w3-black w3-button">1</a>
+      <a href="#" class="w3-bar-item w3-button w3-hover-black">»</a>
+      
+
+    </div>
+  </div>
+
+  <div class="w3-container w3-padding-large" style="margin-bottom:32px">
+    <h4><b>About Our Company</b></h4>
+    <p>KZ University Consulting is an educational advisory company helping students enter top universities in Kazakhstan. 
+We provide professional guidance, document review, and scholarship consultation services.</p>
+    
+    <h4>Our Expertise</h4>
+    <!-- Progress bars / Skills -->
+    <p>Admission Success Rate</p>
+    <div class="w3-grey">
+      <div class="w3-container w3-dark-grey w3-padding w3-center" style="width:95%">95%</div>
+    </div>
+    <p>Scholarship Approval</p>
+    <div class="w3-grey">
+      <div class="w3-container w3-dark-grey w3-padding w3-center" style="width:85%">85%</div>
+    </div>
+    <p>Student Satisfaction</p>
+    <div class="w3-grey">
+      <div class="w3-container w3-dark-grey w3-padding w3-center" style="width:90%">90%</div>
+    </div>
+    <p>
+      <button class="w3-button w3-dark-grey w3-padding-large w3-margin-top w3-margin-bottom">
+        <i class="fa fa-download w3-margin-right"></i>Download Resume
+      </button>
+    </p>
+    <hr>
+    
+    <h4>Consultation Packages</h4>
+    <!-- Pricing Tables -->
+    <div class="w3-row-padding" style="margin:0 -16px">
+      <div class="w3-third w3-margin-bottom">
+        <ul class="w3-ul w3-border w3-white w3-center w3-opacity w3-hover-opacity-off">
+          <li class="w3-black w3-xlarge w3-padding-32">Initial Consultation</li>
+<li class="w3-padding-16">University Selection Guidance</li>
+<li class="w3-padding-16">Program Comparison</li>
+<li class="w3-padding-16">Document Checklist</li>
+<li class="w3-padding-16">Email Support (7 Days)</li>
+<li class="w3-padding-16">
+  <h2>$100</h2>
+  <span class="w3-opacity">one-time payment</span>
+</li>
+
+          <li class="w3-light-grey w3-padding-24">
+            <button class="w3-button w3-teal w3-padding-large w3-hover-black">Sign Up</button>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="w3-third w3-margin-bottom">
+        <ul class="w3-ul w3-border w3-white w3-center w3-opacity w3-hover-opacity-off">
+          <li class="w3-teal w3-xlarge w3-padding-32">Application Support</li>
+<li class="w3-padding-16">Full Admission Guidance</li>
+<li class="w3-padding-16">Motivation Letter Review</li>
+<li class="w3-padding-16">Scholarship Assistance</li>
+<li class="w3-padding-16">Priority Email Support</li>
+<li class="w3-padding-16">
+  <h2>$300</h2>
+  <span class="w3-opacity">per student</span>
+</li>
+
+          <li class="w3-light-grey w3-padding-24">
+            <button class="w3-button w3-teal w3-padding-large w3-hover-black">Sign Up</button>
+          </li>
+        </ul>
+      </div>
+      
+      <div class="w3-third">
+        <ul class="w3-ul w3-border w3-white w3-center w3-opacity w3-hover-opacity-off">
+          <li class="w3-black w3-xlarge w3-padding-32">Full Admission Package</li>
+<li class="w3-padding-16">University & Major Selection</li>
+<li class="w3-padding-16">Complete Document Preparation</li>
+<li class="w3-padding-16">Interview Preparation</li>
+<li class="w3-padding-16">Scholarship Strategy Planning</li>
+<li class="w3-padding-16">
+  <h2>$600</h2>
+  <span class="w3-opacity">complete service</span>
+</li>
+
+          <li class="w3-light-grey w3-padding-24">
+            <button class="w3-button w3-teal w3-padding-large w3-hover-black">Sign Up</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Contact Section -->
+  <div class="w3-container w3-padding-large w3-grey">
+    <h4 id="contact"><b>Contact Me</b></h4>
+    <div class="w3-row-padding w3-center w3-padding-24" style="margin:0 -16px">
+      <div class="w3-third w3-dark-grey">
+        <p><i class="fa fa-envelope w3-xxlarge w3-text-light-grey"></i></p>
+        <p>info@kzconsulting.kz</p>
+      </div>
+      <div class="w3-third w3-teal">
+        <p><i class="fa fa-map-marker w3-xxlarge w3-text-light-grey"></i></p>
+        <p>Astana, Kazakhstan</p>
+      </div>
+      <div class="w3-third w3-dark-grey">
+        <p><i class="fa fa-phone w3-xxlarge w3-text-light-grey"></i></p>
+        <p>+7172 787878</p>
+      </div>
+    </div>
+    <hr class="w3-opacity">
+    <form action="/action_page.php" target="_blank">
+      <div class="w3-section">
+        <label>Name</label>
+        <input class="w3-input w3-border" type="text" name="Name" required>
+      </div>
+      <div class="w3-section">
+        <label>Email</label>
+        <input class="w3-input w3-border" type="text" name="Email" required>
+      </div>
+      <div class="w3-section">
+        <label>Message</label>
+        <input class="w3-input w3-border" type="text" name="Message" required>
+      </div>
+      <button type="submit" class="w3-button w3-black w3-margin-bottom"><i class="fa fa-paper-plane w3-margin-right"></i>Send Message</button>
+    </form>
+  </div>
+<!-- Course Project 2-->
+<div class="w3-container w3-padding-large w3-white" id="advancedQuiz">
+  <img src="w3images/avatar_g2.jpg" width="600px", height="340px">
+  <h3><b>University Admission Assessment Quiz</b></h3>
+<p>Evaluate your chances and receive a personalized discount on our consulting services.</p>
+
+  <div id="quizContainer"></div>
+
+  <button onclick="submitQuiz()" class="w3-button w3-teal">Submit Quiz</button>
+
+  <p id="scoreResult"></p>
+  <p id="discountResult"></p>
+
+  <hr>
+
+  <h4>Theme Toggle</h4>
+  <button id="themeButton" class="w3-button w3-dark-grey">Toggle Theme</button>
+</div>
+
+  <!-- Footer -->
+  <footer class="w3-container w3-padding-32 w3-dark-grey">
+  <div class="w3-row-padding">
+    <div class="w3-third">
+      <h3>ABOUT KZ CONSULTING</h3>
+      <p>KZ University Consulting helps students successfully apply to top universities in Kazakhstan.
+We provide professional guidance, scholarship assistance, and full admission support.</p>
+      <p>Empowering students to build their future through quality education.</p>
+    </div>
+  
+    <div class="w3-third">
+      <h3>USEFUL RESOURCES</h3>
+      <ul class="w3-ul w3-hoverable">
+        <li class="w3-padding-16">
+          
+          <span class="w3-large">Application Deadlines</span><br>
+          <span>Updated yearly admission calendar</span>
+        </li>
+        <li class="w3-padding-16">
+     
+          <span class="w3-large">Scholarship Programs</span><br>
+          <span>Government & university grants</span>
+        </li> 
+        <li class="w3-padding-16">
+    <span class="w3-large">Entrance Requirements</span><br>
+    <span>IELTS, UNT, and other exams</span>
+  </li>
+      </ul>
+    </div>
+
+    <div class="w3-third">
+      <h3>POPULAR TAGS</h3>
+      <p>
+        <span class="w3-tag w3-black w3-margin-bottom">Study in Kazakhstan</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Admission</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Bachelor</span>
+        <span class="w3-tag w3-grey w3-small w3-margin-bottom">Nazarbayev University</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Master</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Astana</span>
+        <span class="w3-tag w3-grey w3-small w3-margin-bottom">ENU</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Almaty</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Career Planning</span>
+        <span class="w3-tag w3-grey w3-small w3-margin-bottom">KazNU</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Guidance</span> <span class="w3-tag w3-grey w3-small w3-margin-bottom">Consultation</span>
+        <span class="w3-tag w3-grey w3-small w3-margin-bottom">Scholarships</span> 
+      </p>
+    </div>
+
+  </div>
+  </footer>
+  
+  <div class="w3-black w3-center w3-padding-24"> &copy; 2026 KZ University Consulting | All Rights Reserved</div>
+
+<!-- End page content -->
+</div>
+
+<script>
+// Script to open and close sidebar
+function w3_open() {
+    document.getElementById("mySidebar").style.display = "block";
+    document.getElementById("myOverlay").style.display = "block";
+}
+ 
+function w3_close() {
+    document.getElementById("mySidebar").style.display = "none";
+    document.getElementById("myOverlay").style.display = "none";
+}
+</script>
+
+</body>
+</html>
